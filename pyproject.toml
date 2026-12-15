@@ -1,0 +1,30 @@
+[project]
+name = "rag-basic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ayush143", email = "ask969529@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "dotenv>=0.9.9",
+    "faiss-cpu>=1.16.0",
+    "langchain>=1.5.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.0",
+    "langchain-google-genai>=4.5.0",
+    "langchain-huggingface>=1.2.3",
+    "langchain-qdrant>=1.1.0",
+    "pymupdf>=2.1",
+    "pypdf>=7.0.1",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+rag-basic = "rag_basic:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
